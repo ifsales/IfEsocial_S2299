@@ -1,0 +1,20 @@
+{
+    "produto":  "IfEsocial_S2299",
+    "versao":  "1.0.5.0",
+    "data":  "2026-12-14",
+    "titulo":  "IfEsocial_S2299 1.0.5.0",
+    "download":  "https://github.com/ifsales/IfEsocial_S2299/releases/download/v1.0.5.0/IfEsocial_S2299_Setup_1.0.5.0.exe",
+    "arquivo":  "IfEsocial_S2299_Setup_1.0.5.0.exe",
+    "sha256":  "a8318623cdda94c9c8230d4d1000e0b65fbf1abd5ac9f700b7f5227c2cfa016f",
+    "portable":  {
+                     "arquivo":  "IfEsocial_S2299_Portable_1.0.5.0.zip",
+                     "download":  "https://github.com/ifsales/IfEsocial_S2299/releases/download/v1.0.5.0/IfEsocial_S2299_Portable_1.0.5.0.zip",
+                     "sha256":  "eec32ea8206294ca20b18b8ab1934489dbc1af6a99e3700ec31f8c68b133973c"
+                 },
+    "obrigatoria":  true,
+    "descricao":  [
+                      "Primeira versão publicada",
+                      "Certificado digital",
+                      "Atualização automática e obrigatória"
+                  ]
+}
